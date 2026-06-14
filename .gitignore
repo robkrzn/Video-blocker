@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings (CLAUDE.md in repo root is intentionally tracked)
+.claude/
+
+# Packaged extension
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log

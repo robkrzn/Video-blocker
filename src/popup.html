@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      width: 260px;
+      padding: 16px;
+    }
+    h1 {
+      font-size: 15px;
+      margin: 0 0 4px;
+    }
+    .sub {
+      margin: 0 0 14px;
+      opacity: 0.6;
+      font-size: 12px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-top: 1px solid rgba(128, 128, 128, 0.25);
+    }
+    .row span { font-weight: 500; }
+
+    /* Toggle switch */
+    .switch { position: relative; width: 42px; height: 24px; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; inset: 0; cursor: pointer;
+      background: rgba(128, 128, 128, 0.4);
+      border-radius: 24px; transition: 0.2s;
+    }
+    .slider::before {
+      content: ""; position: absolute;
+      height: 18px; width: 18px; left: 3px; top: 3px;
+      background: #fff; border-radius: 50%; transition: 0.2s;
+    }
+    input:checked + .slider { background: #2d7ff9; }
+    input:checked + .slider::before { transform: translateX(18px); }
+
+    .hint {
+      margin: 14px 0 0;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <h1>Autoplay Video Blocker</h1>
+  <p class="sub">Block autoplay per site</p>
+
+  <label class="row">
+    <span>Facebook</span>
+    <span class="switch">
+      <input type="checkbox" id="facebook">
+      <span class="slider"></span>
+    </span>
+  </label>
+
+  <label class="row">
+    <span>Instagram</span>
+    <span class="switch">
+      <input type="checkbox" id="instagram">
+      <span class="slider"></span>
+    </span>
+  </label>
+
+  <p class="hint">Click a video to play it. Changes apply to open tabs immediately.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
